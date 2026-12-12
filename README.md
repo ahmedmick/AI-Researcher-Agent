@@ -7,7 +7,10 @@ Instead of using a framework (LangChain, etc.), this project implements the core
 ---
 
 ## Overview
-<video src="https://github.com/user-attachments/assets/f1e6074d-512b-4dfb-ba25-e1ed2c826694" width="80%" loop autoplay controls muted></video>
+
+https://github.com/user-attachments/assets/dd045cf9-3786-405d-9ff8-f249aff5fb7a
+
+
 
 ---
 
