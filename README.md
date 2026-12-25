@@ -6,6 +6,14 @@ Instead of using a framework (LangChain, etc.), this project implements the core
 
 ---
 
+## Overview
+
+https://github.com/user-attachments/assets/dd045cf9-3786-405d-9ff8-f249aff5fb7a
+
+
+
+---
+
 ## Features
 
 - 🔎 **Web search** via the [Tavily](https://tavily.com) API
